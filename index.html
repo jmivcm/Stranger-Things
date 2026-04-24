@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <img src="stranger.png" height="30%" width="100%"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>Stranger Things</title>
+
+
+<style>
+body {
+    font-family: Arial;
+    background-color: black;
+    color: white;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+  .fila {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .fila img {
+    width: 100%;
+  }
+}
+
+
+nav {
+    background-color: #ff0000;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: rgba(0, 0, 0, 0.618);
+}
+
+section {
+    padding: 30px;
+}
+
+h2 {
+    color: red;
+    font-size: 35px
+}
+
+
+.fila {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.reversa {
+    flex-direction: row-reverse;
+}
+
+.fila img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.texto {
+    max-width: 100%;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 20px;
+    text-align: center;
+}
+
+a {
+    color: #E1306C;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.btn-regresar {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 15px;
+  background-color: red;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-regresar:hover {
+  background-color: darkred;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#trailers {
+    text-align: center;
+}
+
+#trailers a {
+    font-size: 18px;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: red;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#trailers a:hover {
+    background-color: darkred;
+}
+
+.btn-subir {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: red;
+    color: white;
+    padding: 12px 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+    box-shadow: 0 0 10px black;
+    transition: 0.3s;
+}
+
+.btn-subir:hover {
+    background: darkred;
+    transform: scale(1.1);
+}
+
+
+footer {
+    background-color: #111;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    color: white;
+    font-size: 8px;
+}
+
+
+</style>
+
+</head>
+
+<body id="top">
+
+<header>
+<h1>Stranger Things</h1>
+<style>
+    p {
+    margin-bottom: 15px;
+    font-size: 20px;
+    text-align: center;
+}
+h1 {
+    color: rgb(252, 252, 252);
+    font-size: 40px
+}
+</style>
+</header>
+
+
+
+<nav>
+<a href="#creadores">Creadores</a>
+<a href="#idea">Idea</a>
+<a href="#personajes">Personajes</a>
+<a href="#impacto">Impacto</a>
+<a href="#curiosidades">Curiosidades</a>
+<a href="#detras">Detrás de cámaras</a>
+<a href="#trailers">Trailers</a>
+<a href="#teorias">Teorias</a>
+</nav>
+
+
+<section id="creadores">
+<h2>Creadores</h2>
+<div class="fila">
+    <img src="duffer.jpg">
+
+
+<div class="texto">
+<p>
+Stranger Things fue creada por los hermanos Matt Duffer y Ross Duffer
+<a href="https://www.instagram.com/rossduffer" target="_blank">(@rossduffer)</a>,quienes comenzaron su carrera trabajando en proyectos de cine y televisión con un estilo enfocadoen el misterio y el suspenso. Antes de alcanzar el éxito mundial con esta serie, ya habían participado en producciones más pequeñas, pero fue con este proyecto que lograron consolidarsedentro de la industria del entretenimiento.
+</p>
+
+<p>
+La serie fue producida y distribuida por Netflix, una de las plataformas más importantes 
+de streaming a nivel mundial. Netflix apostó por la idea de los hermanos Duffer incluso 
+cuando el proyecto no había sido aceptado por otras cadenas. De hecho, los creadores 
+presentaron su idea a varias productoras, pero muchas la rechazaron porque no confiaban
+en una historia protagonizada principalmente por niños ni en la mezcla de géneros.
+</p>
+
+<p>
+Una vez aceptado el proyecto, Netflix les dio bastante libertad creativa, lo cual permitió
+que la serie mantuviera un estilo muy definido y original. Los hermanos Duffer trabajaron
+no solo como creadores, sino también como guionistas y directores en varios episodios,
+lo que ayudó a mantener coherencia en la historia.
+</p>
+</div>
+</div>
+</section>
+
+
+<section id="idea">
+<h2>¿Cómo surgio la idea?</h2>
+
+
+<div class="fila">
+<img src="idea1.webp">
+
+<div class="texto">
+<p>
+La idea de Stranger Things surgió a partir del interés de los hermanos Duffer
+por contar una historia que combinara lo cotidiano con lo sobrenatural. 
+Querían crear una serie donde un entorno aparentemente normal, como un pequeño pueblo,
+escondiera secretos oscuros y peligrosos.
+</p>
+
+<p>
+Una de las principales inspiraciones fue el caso real de niños desaparecidos
+en Estados Unidos durante los años 70 y 80. Este tipo de historias generaban
+miedo en la sociedad, y los creadores quisieron usar ese concepto como punto 
+de partida para desarrollar una trama más compleja.
+</p>
+
+<p>
+También se inspiraron en teorías de conspiración relacionadas con experimentos
+secretos del gobierno, como el Proyecto MK-Ultra, en el que supuestamente se 
+realizaban pruebas con personas para estudiar el control mental. A partir de 
+estas ideas, construyeron el personaje de Eleven y el laboratorio de Hawkins.
+</p>
+</div>
+</div>
+
+
+<div class="fila reversa">
+<img src="idea.avif">
+
+<div class="texto">
+<p>
+En cuanto a influencias creativas, los hermanos Duffer tomaron referencias de 
+obras de Stephen King, conocido por historias de terror en pueblos pequeños,
+y de Steven Spielberg, famoso por películas donde niños viven aventuras extraordinarias.
+Esta mezcla de estilos ayudó a crear una historia que combina miedo, emoción y aventura.
+</p>
+
+<p>
+Otro punto clave en la creación fue el deseo de hacer una historia centrada en la amistad. 
+Los protagonistas son niños que enfrentan situaciones peligrosas, pero logran salir
+adelante gracias a su unión. Esto hace que la serie no solo sea de terror, sino también emocional.
+</p>
+
+<p>
+Además, los creadores querían rendir homenaje a la cultura de los años 80, una 
+época que consideran muy importante para el cine y la televisión. Por eso incluyeron
+elementos como bicicletas, juegos de mesa, música y referencias a películas clásicas.
+</p>
+
+<p>
+Al inicio, la serie tenía otro nombre y una estructura un poco diferente, pero con 
+el tiempo fue evolucionando hasta convertirse en lo que conocemos hoy. Gracias a la
+combinación de todas estas ideas, Stranger Things logró destacarse por su originalidad
+y conectar con una gran audiencia.
+</p>
+</div>
+</div>
+</section>
+
+
+
+<section id="personajes">
+  <h2>Personajes</h2>
+
+  <style>
+    .personajes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.fila img {
+  width: 250px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card a {
+  color: #E1306C;
+  text-decoration: none;
+}
+.card {
+    background-color: #111;
+    width: 250px;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px red;
+    transition: 0.3s;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+  </style>
+
+  <div class="personajes">
+   
+
+    <div class="card">
+      <img src="millie.jpg">
+      <h3>Eleven</h3>
+      <p>Millie Bobby Brown</p>
+      <a href="https://www.instagram.com/milliebobbybrown/" target="_blank">@milliebobbybrown</a>
+    </div>
+
+    <div class="card">
+      <img src="finn.jpg">
+      <h3>Mike</h3>
+      <p>Finn Wolfhard</p>
+      <a href="https://www.instagram.com/finnwolfhardofficial/" target="_blank">@finnwolfhardofficial</a>
+    </div>
+
+    <div class="card">
+      <img src="gatten.jpg"/>
+      <h3>Dustin</h3>
+      <p>Gaten Matarazzo</p>
+      <a href="https://www.instagram.com/gatenm123/" target="_blank">@gatenm123</a>
+    </div>
+
+    <div class="card">
+      <img src="caleb.jpg">
+      <h3>Lucas</h3>
+      <p>Caleb McLaughlin</p>
+      <a href="https://www.instagram.com/calebmclaughlin/" target="_blank">@calebmclaughlin</a>
+    </div>
+
+      <div class="card">
+  <img src="sadie.jpg">
+     <h3>Max</h3>
+     <p>Sadie Sink</p>
+      <a href="https://www.instagram.com/sadiesink_" target="_blank">@sadiesink_</a>
+</div>
+
+<div class="card">
+      <img src="winona.jpg">
+     <h3>Joyce</h3>
+     <p>Winona Ryder</p>
+     <a href="https://www.instagram.com/winona_ryder/" target="_blank">@winona_ryder</a>
+</div>
+
+  <div class="card">
+     <img src="joe.jpg">
+     <h3>Steve</h3>
+     <p>Joe Keery</p>
+     <a href="https://www.instagram.com/djotime?igsh=ankxaWhtNmpzdXV0" target="_blank">@uncle_jezzy</a>
+</div>
+
+<div class="card">
+     <img src="natalia.jpg">
+     <h3>Nancy</h3>
+     <p>Natalia Dyer</p>
+     <a href="https://www.instagram.com/nattyiceofficial/" target="_blank">@nattyiceofficial</a>
+</div>
+
+<div class="card">
+     <img src="david.jpg">
+     <h3>Hopper</h3>
+     <p>David Harbour</p>
+     <a href="https://www.instagram.com/dkharbour/" target="_blank">@dkharbour</a>
+</div>
+
+<div class="card">
+     <img src="maya.jpg">
+     <h3>Robin</h3>
+     <p>Maya Hawke</p>
+     <a href="https://www.instagram.com/mayahawke/" target="_blank">@mayahawke</a>
+</div>
+
+<div class="card">
+     <img src="charlie.jpg">
+     <h3>Jonathan</h3>
+     <p>Charlie Heaton</p>
+     <a href="https://www.instagram.com/charlie.r.heaton/" target="_blank">@charlie.r.heaton</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="impacto">
+<h2>Impacto</h2>
+
+ <style>
+    .fila {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .reversa {
+      flex-direction: row-reverse;
+    }
+
+    .fila img {
+      width: 260px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: red;
+      margin-bottom: 20px;
+    }
+
+    p {
+      text-align: justify;
+    }
+
+    .fila img {
+  width: 350px;
+  height: auto;
+}
+  </style>
+
+
+
+<div class="fila">
+    <img src="elenco.jpg" alt="ELENCO">
+    <p>
+      Stranger Things se convirtió en una de las series más influyentes de los últimos años desde su estreno en 2016.
+     Su impacto no se limitó únicamente al entretenimiento, sino que logró expandirse hacia distintos aspectos de la cultura popular.
+     A diferencia de muchas producciones que solo son tendencia por poco tiempo, esta serie se mantuvo vigente durante años,
+     generando conversación constante entre el público y convirtiéndose en un fenómeno global.
+    </p>
+  </div>
+
+<div class="fila reversa">
+    <img src="80.jpg" alt="Estilo años 80">
+    <p>
+      Uno de los aspectos más importantes de su impacto fue la conexión entre generaciones. 
+      La historia se desarrolla en los años 80, lo que permitió que los adultos recordaran su
+     juventud mediante la música, la moda y el ambiente de esa época. Al mismo tiempo, los
+    jóvenes encontraron una historia emocionante llena de misterio, aventura y ciencia ficción.
+     Esta combinación hizo que personas de diferentes edades disfrutaran la serie al mismo tiempo.
+    </p>
+  </div>
+
+ <div class="fila">
+    <img src="musica.jpg" alt="Música retro">
+    <p>
+    Canciones antiguas volvieron a posicionarse en listas de popularidad después de aparecer en escenas clave.
+     Esto permitió que nuevas generaciones conocieran artistas
+     y estilos musicales del pasado, reviviendo el interés por la cultura de los años 80.
+    </p>
+  </div>
+
+   <div class="fila reversa">
+    <img src="teoria.jpg" alt="Redes sociales">
+    <p>
+      En redes sociales, el impacto fue aún más evidente. Cada temporada generaba teorías,
+       debates y análisis por parte de los fans, quienes compartían sus opiniones y descubrimientos en internet.
+        Esto convirtió a la serie en una experiencia colectiva, 
+      donde ver los episodios era solo una parte, y comentarlos se volvió igual de importante. 
+    </p>
+    </div>
+    </section>
+
+<section id="curiosidades">
+<h2>Curiosidades</h2>
+<style>
+    ul {
+    line-height: 1.8;
+}
+    li {
+        margin-bottom: 15px;
+    font-size: 20px;
+     }
+</style>
+
+ <ul>
+        <li>La serie Stranger Things originalmente tenía otros nombres antes de elegir el actual, inspirado en libros de terror de los años 80.</li>
+
+
+        <li>El personaje de Eleven fue difícil de elegir, y la actriz Millie Bobby Brown tuvo que raparse el cabello para interpretar el papel.</li>
+
+        <li>Muchos de los actores principales eran desconocidos antes de la serie, pero después alcanzaron fama mundial.</li>
+
+        <li>El Demogorgon no es completamente digital; en varias escenas se usaron trajes reales combinados con efectos especiales.</li>
+
+        <li>La serie tiene muchas referencias a películas clásicas como E.T., The Goonies e It, lo que le da un estilo nostálgico.</li>
+
+        <li>El pueblo Hawkins es ficticio, pero las grabaciones se hicieron en lugares reales para que la historia se sintiera más creíble.</li>
+
+        <li>La tipografía del título está inspirada en portadas de libros antiguos de terror y ciencia ficción.</li>
+
+        <li>El Upside Down fue diseñado como una versión oscura y deteriorada del mundo real para causar una sensación inquietante.</li>
+
+        <li>La música original se creó con sintetizadores para imitar el sonido característico de los años 80.</li>
+
+        <li>Cada temporada tiene un estilo diferente: misterio, terror, acción y una historia más oscura conforme avanza.</li>
+
+        <li>Muchos objetos de la serie son reales de los años 80 o fueron recreados con mucho detalle.</li>
+
+        <li>El éxito de la serie inspiró a otras producciones a usar el mismo estilo de nostalgia y aventuras juveniles.</li>
+
+        <li>Se han creado videojuegos, libros y productos oficiales gracias a la popularidad de la serie.</li>
+ </ul>
+</section>
+
+<section id="detras">
+<h2>Detrás de cámaras</h2>
+
+<div class="fila">
+<img src="set.jpg">
+
+<div class="texto">
+<p>
+La producción de Stranger Things se caracteriza por su gran atención al detalle, 
+especialmente en la recreación de los años 80. El equipo de producción utilizó objetos
+ reales de la época, así como vestuarios cuidadosamente diseñados para lograr una ambientación auténtica.
+</p>
+
+<p>
+Muchas escenas que parecen completamente digitales en realidad fueron 
+grabadas con efectos prácticos. Por ejemplo, algunas criaturas fueron representadas 
+con trajes reales que luego se mejoraron con efectos visuales.
+</p>
+</div>
+</div>
+
+<div class="fila reversa">
+<img src="rodaje.jpg">
+
+<div class="texto">
+<p>
+Los actores, especialmente los más jóvenes, tuvieron que pasar por entrenamientos
+ intensos para interpretar sus escenas. Además, el ambiente en el set fue descrito
+  como muy colaborativo, lo que ayudó a que la química entre los personajes se sintiera real en pantalla.
+</p>
+
+<p>
+También se utilizaron técnicas de iluminación específicas para crear el ambiente oscuro
+ y misterioso del Upside Down, utilizando tonos fríos y sombras marcadas.
+</p>
+</div>
+</div>
+
+<div class="fila">
+<img src="efectos.jpg">
+
+<div class="texto">
+<p>
+El uso de efectos especiales es una combinación de tecnología moderna y técnicas tradicionales. 
+Esto permite que la serie mantenga un estilo visual único que recuerda al cine clásico, pero con calidad actual.
+</p>
+
+<p>
+Gracias a este trabajo detrás de cámaras, Stranger Things logró destacar no solo por su historia, 
+sino también por su calidad visual y técnica.
+</p>
+</div>
+</div>
+
+</section>
+
+<section id="teorias">
+<h2>Teorías de fans</h2>
+
+<div class="fila">
+<img src="vecna.jpg">
+
+<div class="texto">
+<h3>Vecna controla el Upside Down</h3>
+<p>
+Una de las teorías más aceptadas es que Vecna no es solo un villano, 
+sino el verdadero cerebro detrás de todo lo que ocurre en el Upside Down. 
+Según esta idea, él no solo controla criaturas como el Demogorgon o el Mind Flayer, sino que también moldea la dimensión a su voluntad.
+</p>
+
+<p>
+Los fans han notado que todas las criaturas parecen actuar de forma coordinada, 
+como si respondieran a una misma conciencia. Esto sugiere que el Upside Down podría
+ funcionar como una extensión de la mente de Vecna.
+</p>
+</div>
+</div>
+
+
+
+<div class="fila reversa">
+<img src="once.jpg">
+
+<div class="texto">
+<h3>Eleven creó el Upside Down</h3>
+<p>
+Otra teoría muy interesante es que Eleven fue quien abrió la puerta al Upside Down 
+y posiblemente lo creó de forma indirecta. Al usar sus poderes en el laboratorio, pudo haber generado una ruptura en la realidad.
+</p>
+
+<p>
+Algunos fans creen que esta dimensión refleja el mundo en el momento en que Eleven hizo
+ contacto con el Demogorgon, lo que explicaría por qué todo parece congelado en el tiempo.
+</p>
+</div>
+</div>
+
+
+
+<div class="fila">
+<img src="reloj.jpg">
+
+<div class="texto">
+<h3>El tiempo está detenido</h3>
+<p>
+Se ha observado que el Upside Down parece estar “congelado” en una fecha específica. 
+Esto ha llevado a pensar que el tiempo no avanza en esa dimensión o que funciona de manera diferente.
+</p>
+
+<p>
+Esta teoría explica por qué los objetos no cambian y por qué algunos eventos parecen 
+repetirse o mantenerse intactos, como si la realidad estuviera atrapada.
+</p>
+</div>
+</div>
+
+
+<div class="fila reversa">
+<img src="mente.jpg">
+
+<div class="texto">
+<h3>Conexión mental entre personajes</h3>
+<p>
+Otra teoría sugiere que algunos personajes tienen una conexión mental con el Upside Down. 
+Especialmente Eleven y Will, quienes han tenido contacto directo con esa dimensión.
+</p>
+
+<p>
+Esto explicaría por qué pueden sentir presencias o peligros antes de que ocurran,
+ como si una parte de su mente siguiera conectada con ese mundo.
+</p>
+</div>
+</div>
+
+</section>
+
+
+
+<section id="trailers">
+<h2>TRAILERS</h2>
+<div a>
+    <a href="https://www.netflix.com/title/80057281" target="_blank">Ver en Netflix</a>
+    <a href="https://www.youtube.com/watch?v=b9EkMc79ZSU" target="_blank">Temporada1</a><br>
+    <a href="https://youtu.be/R1ZXOOLMJ8s?si=i5yk2l4DgHj0P0k3" target="_blank">Temporada 2</a>
+    <a href="https://youtu.be/e4XvO7DItmc?si=O6BjsCcHVq7UynFh" target="_blank">Temporada 3</a><br>
+    <a href="https://youtu.be/32qjg3lg7gA?si=r4vdi6ciuPBnpuFn" target="_blank">Temporada 4:volumen 1</a>
+    <a href="https://youtu.be/d0JYlUTbv1A?si=RWXHYlfCNA9jzdiF" target="_blank">Temporada 4:volumen 2</a><br>
+    <a href="https://youtu.be/Paqjr3DDdTs?si=XLq9Cpyn305-gsi3" target="_blank">Temporada 5:volumen 1</a>
+    <a href="https://youtu.be/xgCxY0qWRC4?si=d1TfhLllRCqit2pK" target="_blank">Temporada 5:volumen 2</a><br>
+</div a>
+</section>
+
+<a href="#top" class="btn-subir">↑</a>
+
+</body>
+</html>
